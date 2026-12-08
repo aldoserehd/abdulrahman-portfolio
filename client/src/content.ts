@@ -197,9 +197,9 @@ export const content = {
         },
         {
           id: "security",
-          name: "Cybersecurity",
-          title: "Security in my work.",
-          desc: "My degree is focused on cybersecurity, and it shapes how I build: locked-down database rules, proper auth, least privilege, and understanding how things break so they don't.",
+          name: "Mobile Security Research",
+          title: "My first authorized mobile assessment.",
+          desc: "Assessed a mobile app with the owner's permission, documented crypto issues and compliance gaps, and delivered reports with remediation steps. Scanner warnings are marked separately from confirmed findings. Client details stay private.",
           points: ["Carleton cybersecurity specialization + minor", "Applied Cryptography & Authentication, Networking", "Firestore rules, Firebase Auth, Supabase, Cloudflare"],
         },
       ],
@@ -220,6 +220,7 @@ export const content = {
       bio: "Public repos and some university projects.",
       cta: "View GitHub",
       repos: [
+        { name: "mobile-security-checklist", lang: "Markdown", desc: "My mobile assessment notes: Burp, MobSF, Firebase checks and report writing. Generic methodology only, no client data." },
         { name: "Athar", lang: "TypeScript", desc: "A full library of the Prophet Mohammed's hadiths from all 6 major hadith books, inside the Athar app." },
         { name: "mshro3e-project", lang: "TypeScript", desc: "The Mshro3e app and admin dashboard for Kuwaiti home-based businesses." },
         { name: "Najem-App", lang: "React Native", desc: "Gamified family app where kids earn stars for tasks and redeem rewards." },
@@ -433,9 +434,9 @@ export const content = {
         },
         {
           id: "security",
-          name: "الأمن السيبراني",
-          title: "الأمان في شغلي.",
-          desc: "دراستي مركزة على الأمن السيبراني، وهذا ينعكس على طريقة بنائي: قواعد بيانات محكمة، مصادقة صحيحة، أقل صلاحيات ممكنة، وفهم كيف تنكسر الأنظمة عشان ما تنكسر.",
+          name: "أبحاث أمن تطبيقات الجوال",
+          title: "أول تقييم أمني مصرح به أجريته.",
+          desc: "قيّمت تطبيق جوال بإذن مالكه، ووثقت مشكلات في التشفير وفجوات في الامتثال، وسلمت تقارير تتضمن خطوات المعالجة. فصلت تحذيرات أدوات الفحص عن النتائج المؤكدة، وتبقى تفاصيل العميل خاصة.",
           points: ["تخصص وتخصص فرعي في الأمن السيبراني، كارلتون", "التشفير التطبيقي والمصادقة، الشبكات", "Firestore rules، Firebase Auth، Supabase، Cloudflare"],
         },
       ],
@@ -456,6 +457,7 @@ export const content = {
       bio: "مستودعات عامة وبعض مشاريع الجامعة.",
       cta: "زيارة GitHub",
       repos: [
+        { name: "mobile-security-checklist", lang: "Markdown", desc: "ملاحظاتي لتقييم تطبيقات الجوال: Burp و MobSF وفحوص Firebase وكتابة التقارير. منهجية عامة بدون بيانات العميل." },
         { name: "Athar", lang: "TypeScript", desc: "مكتبة كاملة لأحاديث النبي محمد ﷺ من الكتب الستة داخل تطبيق أثر." },
         { name: "mshro3e-project", lang: "TypeScript", desc: "تطبيق مشروعي ولوحة التحكم للمشاريع المنزلية في الكويت." },
         { name: "Najem-App", lang: "React Native", desc: "تطبيق عائلي يجمع فيه الأطفال النجوم مقابل المهام ويستبدلونها بمكافآت." },
